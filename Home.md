@@ -1,1 +1,3 @@
-Welcome to the create-train-perspective wiki!
+Welcome to the Create: Train Perspective wiki!
+
+[Options](Options)
