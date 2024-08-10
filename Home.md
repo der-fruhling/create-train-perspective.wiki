@@ -1,3 +1,4 @@
 Welcome to the Create: Train Perspective wiki!
 
-[Options](Options)
+### Pages
+- [Options](Options)
