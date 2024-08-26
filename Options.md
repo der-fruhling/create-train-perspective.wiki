@@ -2,9 +2,19 @@ This page lists out and describes the options this mod provides
 
 # Accessing the options
 
+<details open>
+<summary>Versions before 1.0.0</summary>
 On MinecraftForge and NeoForge Legacy the config is accessible in-game without any mods.
 
 On Fabric, you must install [ModMenu] to view the config in-game.
+</details>
+
+<details>
+<summary>Version 1.0.0 and after (in-development)</summary>
+On MinecraftForge and NeoForge Legacy the config is accessible in-game after installing [Cloth Config].
+
+On Fabric, you must install [ModMenu] and [Cloth Config] to view the config in-game.
+</details>
 
 # List of all options
 
@@ -91,3 +101,4 @@ Shows translations used to transform the player while standing on a train. (X, Y
 Shows scalars used to scale leaning and yaw after leaving a train. (CURRENT, LAST)
 
 [ModMenu]: https://modrinth.com/mod/modmenu
+[Cloth Config]: https://modrinth.com/mod/cloth-config
