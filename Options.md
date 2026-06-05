@@ -2,18 +2,15 @@ This page lists out and describes the options this mod provides
 
 # Accessing the options
 
-<details open>
-<summary>Versions before 1.0.0</summary>
-On MinecraftForge and NeoForge Legacy the config is accessible in-game without any mods.
-
-On Fabric, you must install [ModMenu] to view the config in-game.
-</details>
-
-<details>
-<summary>Version 1.0.0 and after (in-development)</summary>
-On MinecraftForge and NeoForge Legacy the config is accessible in-game after installing [Cloth Config].
+On MinecraftForge and NeoForge the config is accessible in-game after installing [Cloth Config].
 
 On Fabric, you must install [ModMenu] and [Cloth Config] to view the config in-game.
+
+<details>
+<summary>Before 1.0.0</summary>
+On MinecraftForge and NeoForge the config is accessible in-game without any mods.
+
+On Fabric, you must install [ModMenu] to view the config in-game.
 </details>
 
 # List of all options
@@ -30,7 +27,7 @@ Defaults to true.
 ### Enable Leaning
 
 **Boolean (true or false):**  
-If false, disables the mod's "leaning functionality". This helps pin the camera so that riding a train is more immersive.
+If false, disables the mod's "leaning" functionality. This helps pin the camera so that riding a train is more immersive.
 
 When the train the player is riding traverses a slope, the mod will shift the camera backwards and turn up to compensate. The mod refers to this as "leaning" because of how it appears without the train present.
 
